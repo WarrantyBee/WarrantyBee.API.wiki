@@ -1,5 +1,3 @@
-# User Endpoints
-
 The User endpoints are used to manage the profile of the currently authenticated user. All endpoints in this section require a valid JSON Web Token (JWT) to be sent in the `Authorization` header.
 
 [🔙 Back to Home](https://github.com/WarrantyBee/WarrantyBee.API/wiki/Home)
