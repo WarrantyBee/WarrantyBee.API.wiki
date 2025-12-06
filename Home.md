@@ -19,7 +19,7 @@ Getting started with the WarrantyBee API is a straightforward process. Follow th
 All URLs referenced in this documentation have the following base:
 
 ```
-https://api.warrantybee.com
+https://localhost:8080/api
 ```
 
 ## 🔑 Authentication
