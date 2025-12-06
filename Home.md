@@ -102,4 +102,4 @@ We are constantly expanding the API. Upcoming resources will include:
 
 ## 👨‍💻 Developer Setup
 
-To get the API up and running on your local machine, please follow the detailed instructions in our **[Developer Setup Guide](https://github.com/WarrantyBee/WarrantyBee.API/wiki/Home/Developer%20Setup)**. This guide will walk you through cloning the repository, installing dependencies, and configuring your environment.
+To get the API up and running on your local machine, please follow the detailed instructions in our **[Developer Setup Guide](https://github.com/WarrantyBee/WarrantyBee.API/wiki/Home/Developer-Setup)**. This guide will walk you through cloning the repository, installing dependencies, and configuring your environment.
