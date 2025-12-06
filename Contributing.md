@@ -1,5 +1,3 @@
-# Contributing to WarrantyBee API
-
 First off, thank you for considering contributing to the WarrantyBee API! It's people like you that make open source great.
 
 ## Code of Conduct
