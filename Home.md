@@ -3,7 +3,6 @@
 ![Build Status](https://github.com/WarrantyBee/WarrantyBee.API/actions/workflows/build.yml/badge.svg)
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
-
 Welcome to the official home for the WarrantyBee REST API! This document is your guide to understanding and interacting with our API. Whether you're looking to integrate your application with our services or explore the data we have, you're in the right place. Our API is designed to be predictable, powerful, and easy to use.
 
 ## 🚀 Getting Started
@@ -75,26 +74,32 @@ An error response is indicated by a `4xx` or `5xx` HTTP status code and the `suc
 
 In addition to the error response body, we use standard HTTP status codes to indicate the success or failure of a request.
 
-| Status Code | Meaning | Description |
-| :--- | :--- | :--- |
-| `200 OK` | Success | The request was successful. |
-| `201 Created`| Success | The resource was successfully created. |
-| `400 Bad Request`| Client Error | The request was malformed, such as having missing or invalid parameters. |
-| `401 Unauthorized` | Client Error | Authentication failed. The provided token is missing, invalid, or expired. |
-| `403 Forbidden` | Client Error | You do not have permission to access this resource. |
-| `404 Not Found` | Client Error | The requested resource could not be found. |
-| `429 Too Many Requests` | Client Error | You have exceeded the rate limit. Please wait before making new requests. |
-| `500 Internal Server Error` | Server Error | Something went wrong on our end. Please try again later. |
+| Status Code                 | Meaning      | Description                                                                |
+| :-------------------------- | :----------- | :------------------------------------------------------------------------- |
+| `200 OK`                    | Success      | The request was successful.                                                |
+| `201 Created`               | Success      | The resource was successfully created.                                     |
+| `400 Bad Request`           | Client Error | The request was malformed, such as having missing or invalid parameters.   |
+| `401 Unauthorized`          | Client Error | Authentication failed. The provided token is missing, invalid, or expired. |
+| `403 Forbidden`             | Client Error | You do not have permission to access this resource.                        |
+| `404 Not Found`             | Client Error | The requested resource could not be found.                                 |
+| `429 Too Many Requests`     | Client Error | You have exceeded the rate limit. Please wait before making new requests.  |
+| `500 Internal Server Error` | Server Error | Something went wrong on our end. Please try again later.                   |
 
 ## 🧭 API Endpoints
 
 Our API is organized into logical resources. You can find detailed information about each endpoint, including required parameters, and example requests and responses, on their respective pages.
 
-*   **[Authentication](https://github.com/WarrantyBee/WarrantyBee.API/wiki/Authentication)**: Manage user sessions, registration, and password recovery.
-*   **[Users](https://github.com/WarrantyBee/WarrantyBee.API/wiki/Users)**: Access and manage user profiles.
-*   **[Countries](https://github.com/WarrantyBee/WarrantyBee.API/wiki/Countries)**: Retrieve details about supported countries.
+- **[Authentication](https/github.com/WarrantyBee/WarrantyBee.API/wiki/Authentication)**: Manage user sessions, registration, and password recovery.
+- **[Users](https://github.com/WarrantyBee/WarrantyBee.API/wiki/Users)**: Access and manage user profiles.
+- **[Countries](https://github.com/WarrantyBee/WarrantyBee.API/wiki/Countries)**: Retrieve details about supported countries.
+- **[Developer Setup](./setup.md)**: How to set up the development environment.
 
 We are constantly expanding the API. Upcoming resources will include:
-*   Products
-*   Warranties
-*   Claims
+
+- Products
+- Warranties
+- Claims
+
+## 👨‍💻 Developer Setup
+
+To get the API up and running on your local machine, please follow the detailed instructions in our **[Developer Setup Guide](https://github.com/WarrantyBee/WarrantyBee.API/wiki/Home/Developer%20Setup)**. This guide will walk you through cloning the repository, installing dependencies, and configuring your environment.
