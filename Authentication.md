@@ -4,7 +4,7 @@ The Authentication endpoints are used for managing user registration, login, and
 
 A successful login will provide you with a JSON Web Token (JWT) that must be included in the `Authorization` header for all subsequent requests to secured endpoints.
 
-[🔙 Back to Home](./Home.md)
+[🔙 Back to Home](https://github.com/WarrantyBee/WarrantyBee.API/wiki/Home)
 
 ---
 
