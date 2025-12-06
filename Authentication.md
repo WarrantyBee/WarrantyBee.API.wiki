@@ -1,5 +1,3 @@
-# Authentication Endpoints
-
 The Authentication endpoints are used for managing user registration, login, and password recovery. These are the primary endpoints for gaining access to the protected resources of the WarrantyBee API.
 
 A successful login will provide you with a JSON Web Token (JWT) that must be included in the `Authorization` header for all subsequent requests to secured endpoints.
