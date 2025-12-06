@@ -1,5 +1,3 @@
-# Countries Endpoints
-
 The Countries endpoints provide public access to geographical, cultural, and regional data used throughout the WarrantyBee application. These endpoints do not require authentication.
 
 [🔙 Back to Home](https://github.com/WarrantyBee/WarrantyBee.API/wiki/Home)
