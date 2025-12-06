@@ -1,5 +1,3 @@
-# WarrantyBee API Developer Setup
-
 This document provides instructions for setting up the development environment for the WarrantyBee API.
 
 ## 1. Prerequisites
