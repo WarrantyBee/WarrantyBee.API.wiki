@@ -47,20 +47,61 @@ Returns the full `UserResponse` object.
         "addressLine2": "Apt 4B",
         "city": "Anytown",
         "postalCode": "12345",
-        "region": { "id": 43, "name": "California", ... },
-        "country": { "id": 1, "name": "United States", ... }
+        "region": {
+          "id": 43,
+          "name": "California",
+          "iso": "US-CA",
+          "capital": "Sacramento",
+          "timezoneId": 81
+        },
+        "country": {
+          "id": 1,
+          "name": "United States",
+          "iso2": "US",
+          "iso3": "USA",
+          "code": "USA",
+          "officialName": "United States of America",
+          "capital": "Washington, D.C.",
+          "phoneCode": "+1"
+        }
       },
-      "timezone": { "id": 81, "name": "America/Los_Angeles", ... },
-      "currency": { "id": 1, "name": "US Dollar", ... },
-      "culture": { "id": 1, "iso": "en-US", ... },
-      "settings": { "is2FAEnabled": false, ... },
+      "timezone": {
+        "id": 81,
+        "name": "America/Los_Angeles",
+        "abbreviation": "PST",
+        "offsetMinutes": -480,
+        "dst": false,
+        "currentOffsetMinutes": -480
+      },
+      "currency": {
+        "id": 1,
+        "name": "US Dollar",
+        "iso": "USD",
+        "code": "USD",
+        "symbol": "$",
+        "minorUnit": 2
+      },
+      "culture": {
+          "id": 1,
+          "iso": "en-US",
+          "rtl": false,
+          "language": {
+              "id": 1,
+              "name": "English",
+              "iso": "en",
+              "nativeName": "English"
+          }
+      },
+      "settings": {
+          "is2FAEnabled": false,
+          "passwordUpdatedAt": "2025-11-20T14:30:00Z"
+      },
       "avatarUrl": "https://example.com/avatar.png"
     }
   },
   "error": null
 }
 ```
-*(The response object is the same as the one returned on successful login. It has been truncated here for brevity.)*
 
 ### Error Responses
 
