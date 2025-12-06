@@ -2,7 +2,7 @@ First off, thank you for considering contributing to the WarrantyBee API! It's p
 
 ## Code of Conduct
 
-This project and everyone participating in it is governed by our [Code of Conduct](CODE_OF_CONDUCT.md). By participating, you are expected to uphold this code. Please report unacceptable behavior.
+This project and everyone participating in it is governed by our [Code of Conduct](https://github.com/WarrantyBee/WarrantyBee.API/wiki/Code-of-Conduct). By participating, you are expected to uphold this code. Please report unacceptable behavior.
 
 ## How Can I Contribute?
 
