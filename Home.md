@@ -90,9 +90,9 @@ In addition to the error response body, we use standard HTTP status codes to ind
 
 Our API is organized into logical resources. You can find detailed information about each endpoint, including required parameters, and example requests and responses, on their respective pages.
 
-*   **[Authentication](./Auth-Controller.md)**: Manage user sessions, registration, and password recovery.
-*   **[Users](./Users-Controller.md)**: Access and manage user profiles.
-*   **[Countries](./Countries-Controller.md)**: Retrieve details about supported countries.
+*   **[Authentication](./Auth.md)**: Manage user sessions, registration, and password recovery.
+*   **[Users](./Users.md)**: Access and manage user profiles.
+*   **[Countries](./Countries.md)**: Retrieve details about supported countries.
 
 We are constantly expanding the API. Upcoming resources will include:
 *   Products
