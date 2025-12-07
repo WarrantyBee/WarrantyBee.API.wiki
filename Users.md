@@ -10,6 +10,7 @@ The following errors can be returned by any endpoint in this section if the auth
 | `401 Unauthorized` | `1055` | Missing or invalid Authorization header. |
 | `401 Unauthorized` | `1056` | Invalid or expired Authentication token. |
 | `401 Unauthorized` | `1054` | The session has expired. Please log in again. |
+| `403 Forbidden` | `1071` | User does not have required security role... | The user does not have the `ACCESS_PROFILE` permission. |
 
 ---
 
@@ -149,6 +150,7 @@ Returns the new, publicly accessible URL for the uploaded avatar.
 | `400 Bad Request`| `1063` | The uploaded file has an invalid format. | The file was not a supported image type. |
 | `400 Bad Request`| `1062` | The uploaded file has exceeded the allowed size. | The image file was larger than 2MB. |
 | `400 Bad Request`| `1015` | Given captcha is expired. | The `captchaResponse` was invalid or expired. |
+| `403 Forbidden` | `1071` | User does not have required security role... | The user does not have the `CHANGE_AVATAR` permission. |
 | `404 Not Found` | `1016` | The specified user is not registered. | The user associated with the token could not be found. |
 | `500 Internal Server Error`| `1064` | There was an error with the storage service. | An error occurred during the file upload process. |
 | `500 Internal Server Error`| `1065` | Avatar could not be updated. | The avatar was uploaded, but the URL could not be saved to the user's profile. |
