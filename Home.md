@@ -92,7 +92,6 @@ Our API is organized into logical resources. You can find detailed information a
 - **[Authentication](https/github.com/WarrantyBee/WarrantyBee.API/wiki/Authentication)**: Manage user sessions, registration, and password recovery.
 - **[Users](https://github.com/WarrantyBee/WarrantyBee.API/wiki/Users)**: Access and manage user profiles.
 - **[Countries](https://github.com/WarrantyBee/WarrantyBee.API/wiki/Countries)**: Retrieve details about supported countries.
-- **[Developer Setup](./setup.md)**: How to set up the development environment.
 
 We are constantly expanding the API. Upcoming resources will include:
 
