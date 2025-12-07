@@ -19,7 +19,7 @@ Retrieves the complete profile object for the currently authenticated user.
 
 *   **Method**: `GET`
 *   **Path**: `/users/profile`
-*   **Permissions**: None (any authenticated user can access their own profile).
+*   **Permissions**:  **Role:** `CUSTOMER`, **Permission:** `ACCESS_PROFILE`
 
 ### Responses
 
@@ -115,7 +115,7 @@ Updates the profile picture for the currently authenticated user. This request m
 
 *   **Method**: `POST`
 *   **Path**: `/users/profile/changeavatar`
-*   **Permissions**: None (any authenticated user can change their own avatar).
+*   **Permissions**: **Role:** `CUSTOMER`, **Permission:** `CHANGE_AVATAR`
 
 ### Request Body
 
