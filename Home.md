@@ -104,6 +104,6 @@ We are constantly expanding the API. Upcoming resources will include:
 
 To get the API up and running on your local machine, please follow the detailed instructions in our **[Developer Setup Guide](https://github.com/WarrantyBee/WarrantyBee.API/wiki/Developer-Setup)**. This guide will walk you through cloning the repository, installing dependencies, and configuring your environment.
 
-## 🤝 Contributing
+## 🤝 Contribution
 
-We welcome contributions from the community! If you're interested in improving the WarrantyBee API, please read our **[Contributing Guidelines](https://github.com/WarrantyBee/WarrantyBee.API/wiki/Contributing)** to learn how you can get involved. Whether it's reporting a bug, proposing a new feature, or submitting a pull request, your help is greatly appreciated.
+We welcome contributions from the community! If you're interested in improving the WarrantyBee API, please read our **[Contributing Guidelines](https://github.com/WarrantyBee/WarrantyBee.API/wiki/Contribution)** to learn how you can get involved. Whether it's reporting a bug, proposing a new feature, or submitting a pull request, your help is greatly appreciated.
