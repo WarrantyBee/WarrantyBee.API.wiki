@@ -74,7 +74,7 @@ git checkout develop
 
 The application relies on several environment variables for proper configuration, including database credentials, JWT settings, and credentials for external services.
 
-To set these up automatically, download the PowerShell script [**`Setup-Dev-Env.ps1`**](https://drive.google.com/uc?export=download&id=1QY2IT5qsq1-JeZgTiZJL-l8RwOxiqtVl) and run it on your machine.
+To set these up automatically, download the PowerShell script [**`Setup-Dev-Env.ps1`**](https://drive.google.com/uc?export=download&id=1LKhVZDfAMsrxf5ujBn4IBgSM9Nhcf0u0) and run it on your machine.
 
 1. Open PowerShell **as an administrator**.
 2. Execute the script using the command below (this temporarily bypasses the execution policy for this session only):
